@@ -9,9 +9,9 @@ const member: CohortMember = {
   name: "Mahamed",
   location: "Nairobi, Kenya",
   goals: [
-    "Barashada horumarinta full-stack TypeScript",
-    "Dhisidda barnaamijyo web oo diyaar u ah isticmaalka",
-    "Wadashaqeyn wanaagsan oo loo maro Git iyo pull requests",
+    "Master full-stack TypeScript development",
+    "Build production web applications",
+    "Collaborate effectively using Git and pull requests",
   ],
   githubUrl: "https://github.com/Mahamed56",
 };
